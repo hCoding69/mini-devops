@@ -19,7 +19,7 @@ docker compose up -d --build
 ```
 
 ## Accès
-http://localhost:8080
+http://localhost:8081
 
 ## Réinitialisation complète
 ```bash
